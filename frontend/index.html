@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Digital Heroes Golf</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <!-- Include component -->
+  <div w3-include-html="components/header.html"></div>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-blue-500 to-indigo-600 text-white py-20">
+    <div class="max-w-6xl mx-auto text-center px-4">
+      <h2 class="text-4xl font-extrabold mb-4">Play. Win. Give Back.</h2>
+      <p class="text-lg mb-8">Track your golf scores, win monthly prizes, and support your favorite charities.</p>
+      <a href="#subscribe" class="bg-yellow-500 hover:bg-yellow-600 text-primary font-bold px-6 py-3 rounded-lg transition">Subscribe Now</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="max-w-7xl mx-auto py-16 px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+        <h3 class="font-bold text-xl mb-2">Track Scores</h3>
+        <p>Enter your last 5 golf scores and see performance trends instantly.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+        <h3 class="font-bold text-xl mb-2">Monthly Draws</h3>
+        <p>Participate in draws and win cash prizes, with a jackpot rollover system.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+        <h3 class="font-bold text-xl mb-2">Charity Impact</h3>
+        <p>Support charities directly from your subscription and make a difference.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div w3-include-html="components/footer.html"></div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="https://www.w3schools.com/lib/w3.js"></script>
+  <script>
+    w3.includeHTML();
+  </script>
+</body>
+</html>

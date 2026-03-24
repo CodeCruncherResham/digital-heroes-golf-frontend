@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Digital Heroes Golf</title>
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <div w3-include-html="components/header.html"></div>
+
+  <section class="max-w-7xl mx-auto py-12 px-4">
+
+    <h2 class="text-3xl font-bold mb-8 text-center">Admin Dashboard</h2>
+
+    <!-- User Management -->
+    <div class="bg-white p-6 rounded-xl shadow-md mb-8 overflow-x-auto">
+      <h3 class="font-bold text-xl mb-4">Users Management</h3>
+      <table class="min-w-full border text-left">
+        <thead>
+          <tr class="bg-gray-100">
+            <th class="px-4 py-2">Name</th>
+            <th class="px-4 py-2">Email</th>
+            <th class="px-4 py-2">Subscription</th>
+            <th class="px-4 py-2">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="userTableBody">
+          <!-- Rendered by admin.js -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Draw Management -->
+    <div class="bg-white p-6 rounded-xl shadow-md mb-8">
+      <h3 class="font-bold text-xl mb-4">Monthly Draw</h3>
+      <button id="runDrawBtn" class="bg-yellow-500 px-4 py-2 rounded hover:bg-yellow-600 text-white">Run Monthly Draw</button>
+      <div id="drawResults" class="mt-4"></div>
+    </div>
+
+    <!-- Winner Verification -->
+    <div class="bg-white p-6 rounded-xl shadow-md mb-8">
+      <h3 class="font-bold text-xl mb-4">Winner Verification</h3>
+      <table class="min-w-full border text-left">
+        <thead>
+          <tr class="bg-gray-100">
+            <th class="px-4 py-2">User</th>
+            <th class="px-4 py-2">Score Screenshot</th>
+            <th class="px-4 py-2">Status</th>
+            <th class="px-4 py-2">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="winnerTableBody">
+          <!-- Rendered by admin.js -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Charity Management -->
+    <div class="bg-white p-6 rounded-xl shadow-md mb-8">
+      <h3 class="font-bold text-xl mb-4">Charity Management</h3>
+      <input type="text" id="charityInput" placeholder="Add new charity" class="border rounded px-3 py-2 w-full mb-2">
+      <button id="addCharityBtn" class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Add Charity</button>
+      <ul id="charityList" class="mt-2 space-y-1"></ul>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <div w3-include-html="components/footer.html"></div>
+
+  <script src="assets/js/admin.js"></script>
+  <script src="https://www.w3schools.com/lib/w3.js"></script>
+  <script>
+    w3.includeHTML();
+  </script>
+</body>
+</html>

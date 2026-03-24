@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard - Digital Heroes Golf</title>
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <div w3-include-html="components/header.html"></div>
+
+  <section class="max-w-7xl mx-auto py-12 px-4">
+
+    <h2 class="text-3xl font-bold mb-6">Your Dashboard</h2>
+
+    <!-- Subscription Status -->
+    <div class="bg-white p-6 rounded-xl shadow-md mb-6">
+      <h3 class="font-bold text-lg mb-2">Subscription</h3>
+      <p>Status: <span id="subscriptionStatus" class="font-semibold text-green-600">Active</span></p>
+      <p>Renewal Date: <span id="renewalDate">30 March 2026</span></p>
+    </div>
+
+    <!-- Score Entry -->
+    <div class="bg-white p-6 rounded-xl shadow-md mb-6">
+      <h3 class="font-bold text-lg mb-2">Enter Scores (Stableford)</h3>
+      <form id="scoreForm" class="space-y-4">
+        <input type="number" min="1" max="45" placeholder="Score" class="border rounded px-3 py-2 w-full">
+        <input type="date" class="border rounded px-3 py-2 w-full">
+        <select id="charitySelect" class="border rounded px-3 py-2 w-full">
+          <option>Select your charity</option>
+        </select>
+        <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition">Submit</button>
+      </form>
+      <ul id="scoreList" class="mt-4 space-y-1"></ul>
+    </div>
+
+    <!-- Dashboard Summary -->
+    <div class="bg-white p-6 rounded-xl shadow-md">
+      <h3 class="font-bold text-lg mb-2">Participation Summary</h3>
+      <p id="drawsEntered">Draws Entered: 0</p>
+      <p id="upcomingDraws">Upcoming Draws: 1</p>
+    </div>
+
+    <!-- Winnings Overview -->
+    <div class="bg-white p-6 rounded-xl shadow-md mt-6">
+      <h3 class="font-bold text-lg mb-2">Winnings Overview</h3>
+      <p>Total Won: <span id="totalWon">₹0</span></p>
+      <p>Current Payment Status: <span id="paymentStatus">Pending</span></p>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <div w3-include-html="components/footer.html"></div>
+
+  <script src="assets/js/dashboard.js"></script>
+  <script src="https://www.w3schools.com/lib/w3.js"></script>
+  <script>
+    w3.includeHTML();
+  </script>
+</body>
+</html>
